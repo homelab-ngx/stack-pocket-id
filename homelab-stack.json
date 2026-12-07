@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 13,
   "name": "pocket-id",
   "nixpkgs": "nixos-unstable",
   "icon": "pocket-id",
@@ -39,6 +39,6 @@
     "http": { "port": 1411, "path": "/healthz" }
   },
   "services": [
-    { "unit": "pocket-id.service", "icon": "pocket-id" }
+    { "unit": "pocket-id.service", "icon": "pocket-id", "package": "config.services.pocket-id.package" }
   ]
 }
