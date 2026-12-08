@@ -28,6 +28,12 @@ relay on the host yet, so Pocket ID sends no mail on it today.
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Pocket ID OpenID Connect provider using passkeys.
+
+## Services
+
+- [Pocket ID](https://pocket-id.org) (`pocket-id.service`): Self-hosted OpenID Connect provider that signs users in with passkeys.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -61,7 +67,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `pocket-id.service` is active.
 - Port 1411 answers at `/healthz`.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
