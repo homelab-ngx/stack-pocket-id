@@ -25,6 +25,23 @@ Mail goes through a relay on the host: in the admin pages, set the SMTP host
 to the stack's gateway address, port 25, no TLS. homelab-ngx has no mail
 relay on the host yet, so Pocket ID sends no mail on it today.
 
+## Route sign-in
+
+The host can put a sign-in in front of routes that have no login of their own,
+using Pocket ID as its OIDC provider.
+
+1. In the host's dashboard, open Settings > Sign-in and pick this stack's route
+   as the provider.
+2. Copy the callback URLs the Sign-in page shows
+   (`https://signin.<domain>/oauth2/callback`, one per domain that has a
+   sign-in route).
+3. In Pocket ID's admin pages, add a confidential OIDC client with those
+   callback URLs (leave Public Client off).
+4. Paste the Client ID and Client Secret into the Sign-in page and save.
+
+Any user Pocket ID lets through can pass the gate. Limit who may use the
+client in Pocket ID if needed.
+
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
